@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Database
+chromaDB/
+*.sqlite3
+*.db
+
+# Logs
+output/app.log
+*.log
+
+# Debug files
+_debug_dom.html
+_patch_*.py
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Credentials/secrets
+*.key
+*.pem
+*.crt
